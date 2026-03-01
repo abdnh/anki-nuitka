@@ -1,0 +1,14 @@
+[project]
+name = "nuitka-test"
+version = "0.1.0"
+description = "A experiment to package Anki using Nuitka"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "aqt[qt,audio]>=25.9.2",
+]
+
+[dependency-groups]
+dev = [
+    "nuitka>=4.0.1",
+]
